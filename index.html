@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Front-end Developer — Angular</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="scene">
+    <div class="grid"></div>
+    <div class="glow"></div>
+
+    <header class="hero">
+      <p class="eyebrow">FRONT-END · ANGULAR · B2B</p>
+      <h1>Front-end Developer</h1>
+      <p class="lead">
+        Nowoczesne, interaktywne i przyjazne dla użytkownika interfejsy
+        dla branży medycznej. Stabilne zatrudnienie i rozwój w zespole seniorów.
+      </p>
+      <div class="hero-actions">
+        <a class="neon" href="#apply">Wyślij zgłoszenie</a>
+        <a class="ghost" href="#stack">Zobacz wymagania</a>
+      </div>
+    </header>
+
+    <section class="panel" id="about">
+      <h2>O firmie EYZEE</h2>
+      <p class="sub">
+        Polska firma realizująca złożone projekty IT i doradcze. Stawiamy na
+        doprecyzowanie wymagań, jakość kodu, testy oraz CI/CD. Tworzymy nowe
+        mikroserwisy i rozwijamy istniejące rozwiązania. Jesteśmy partnerem Atlassian.
+      </p>
+    </section>
+
+    <section class="panel" id="stack">
+      <h2>Technologiczny stack</h2>
+      <div class="tags">
+        <span>Angular</span>
+        <span>JavaScript (ES6+)</span>
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>Node.js</span>
+        <span>NPM</span>
+        <span>Bootstrap</span>
+        <span>SPA</span>
+        <span>Angular Material</span>
+        <span>Swagger</span>
+      </div>
+    </section>
+
+    <section class="panel" id="tasks">
+      <h2>Twoje główne zadania</h2>
+      <ul class="list">
+        <li>Projektowanie i wdrażanie UI z użyciem HTML5, CSS3 i JavaScript.</li>
+        <li>Rozwój dynamicznych aplikacji webowych w oparciu o Angular.</li>
+        <li>Zarządzanie zależnościami i buildem przy użyciu Node.js i NPM.</li>
+        <li>Tworzenie responsywnych, wydajnych komponentów frontendowych.</li>
+        <li>Współpraca z backendem i UX/UI dla spójnych rozwiązań.</li>
+        <li>Dbanie o jakość kodu i standardy (Clean Code).</li>
+      </ul>
+    </section>
+
+    <section class="panel" id="requirements">
+      <h2>Wymagania</h2>
+      <ul class="list">
+        <li>Min. 4 lata doświadczenia jako Front-end Developer.</li>
+        <li>Biegła znajomość HTML5 i CSS3.</li>
+        <li>Solidne doświadczenie z JavaScript (ES6+).</li>
+        <li>Praktyka w Angular oraz Angular Material.</li>
+        <li>Znajomość Node.js i NPM.</li>
+        <li>Doświadczenie w SPA.</li>
+        <li>Praca zgodnie z zasadami Clean Code.</li>
+        <li>Znajomość Swagger do opisu API.</li>
+      </ul>
+    </section>
+
+    <section class="panel" id="nice">
+      <h2>Dodatkowe atuty</h2>
+      <ul class="list">
+        <li>Doświadczenie w projektach medycznych.</li>
+      </ul>
+    </section>
+
+    <section class="panel" id="offer">
+      <h2>Co oferujemy</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>Stabilność</h3>
+          <p>B2B, pełny etat, transparentna komunikacja.</p>
+        </article>
+        <article class="card">
+          <h3>Benefity</h3>
+          <p>Prywatna opieka medyczna, Multisport, angielski.</p>
+        </article>
+        <article class="card">
+          <h3>Sprzęt</h3>
+          <p>Wygodny ноутбук i monitor do pracy.</p>
+        </article>
+        <article class="card">
+          <h3>Rozwój</h3>
+          <p>Szkolenia w Akademii Eyzee, ewaluacje co pół roku.</p>
+        </article>
+        <article class="card">
+          <h3>Narzędzia</h3>
+          <p>JIRA, Confluence, BitBucket.</p>
+        </article>
+        <article class="card">
+          <h3>Zespół</h3>
+          <p>Mocny, seniorski team i dobra atmosfera.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="apply">
+      <h2>Wyślij zgłoszenie</h2>
+      <p class="sub">Zapiszemy Twoje dane lokalnie w przeglądarce.</p>
+      <form id="applyForm" class="form">
+        <label>
+          Imię i nazwisko
+          <input type="text" name="name" placeholder="Jan Kowalski" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="jan@domain.com" required />
+        </label>
+        <label>
+          Krótkie podsumowanie
+          <textarea name="summary" rows="4" placeholder="Twoje doświadczenie w Angular..."></textarea>
+        </label>
+        <button class="neon" type="submit">Zapisz zgłoszenie</button>
+        <button class="ghost" id="clearBtn" type="button">Wyczyść</button>
+      </form>
+      <div class="output">
+        <div class="output-title">Ostatnie zgłoszenie</div>
+        <pre id="output" aria-live="polite">Brak zapisanych danych.</pre>
+      </div>
+    </section>
+
+    <footer class="note">
+      <span>Praca: pełny etat · B2B · branża medyczna</span>
+      <span>Dane lokalne: <strong>localStorage</strong> (klucz <strong>eyzee.apply</strong>).</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
